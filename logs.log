@@ -1,0 +1,2079 @@
+2023-03-01 13:45:28,262:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2023-03-01 13:45:28,262:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2023-03-01 13:45:28,262:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2023-03-01 13:45:28,262:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2023-03-01 13:45:30,533:WARNING:
+'prophet' is a soft dependency and not included in the pycaret installation. Please run: `pip install prophet` to install.
+2023-03-01 13:45:31,399:INFO:PyCaret ClassificationExperiment
+2023-03-01 13:45:31,399:INFO:Logging name: clf-default-name
+2023-03-01 13:45:31,399:INFO:ML Usecase: MLUsecase.CLASSIFICATION
+2023-03-01 13:45:31,399:INFO:version 3.0.0.rc9
+2023-03-01 13:45:31,399:INFO:Initializing setup()
+2023-03-01 13:45:31,399:INFO:self.USI: 151f
+2023-03-01 13:45:31,399:INFO:self._variable_keys: {'X_test', 'y_test', 'logging_param', '_available_plots', 'exp_name_log', 'y_train', 'fold_shuffle_param', 'y', 'gpu_n_jobs_param', 'data', '_ml_usecase', 'fold_generator', 'exp_id', 'n_jobs_param', 'target_param', 'fix_imbalance', 'USI', 'is_multiclass', 'html_param', 'seed', 'pipeline', 'fold_groups_param', 'log_plots_param', 'memory', 'X', 'idx', 'X_train', 'gpu_param'}
+2023-03-01 13:45:31,400:INFO:Checking environment
+2023-03-01 13:45:31,400:INFO:python_version: 3.10.9
+2023-03-01 13:45:31,400:INFO:python_build: ('tags/v3.10.9:1dd9be6', 'Dec  6 2022 20:01:21')
+2023-03-01 13:45:31,400:INFO:machine: AMD64
+2023-03-01 13:45:31,400:INFO:platform: Windows-10-10.0.22621-SP0
+2023-03-01 13:45:31,409:INFO:Memory: svmem(total=8350588928, available=1226162176, percent=85.3, used=7124426752, free=1226162176)
+2023-03-01 13:45:31,410:INFO:Physical Core: 4
+2023-03-01 13:45:31,410:INFO:Logical Core: 8
+2023-03-01 13:45:31,410:INFO:Checking libraries
+2023-03-01 13:45:31,410:INFO:System:
+2023-03-01 13:45:31,410:INFO:    python: 3.10.9 (tags/v3.10.9:1dd9be6, Dec  6 2022, 20:01:21) [MSC v.1934 64 bit (AMD64)]
+2023-03-01 13:45:31,410:INFO:executable: c:\Users\acer\AppData\Local\Programs\Python\Python310\python.exe
+2023-03-01 13:45:31,410:INFO:   machine: Windows-10-10.0.22621-SP0
+2023-03-01 13:45:31,410:INFO:PyCaret required dependencies:
+2023-03-01 13:45:31,411:INFO:                 pip: 23.0.1
+2023-03-01 13:45:31,411:INFO:          setuptools: 65.5.0
+2023-03-01 13:45:31,411:INFO:             pycaret: 3.0.0rc9
+2023-03-01 13:45:31,411:INFO:             IPython: 8.10.0
+2023-03-01 13:45:31,411:INFO:          ipywidgets: 8.0.4
+2023-03-01 13:45:31,411:INFO:                tqdm: 4.64.1
+2023-03-01 13:45:31,411:INFO:               numpy: 1.23.5
+2023-03-01 13:45:31,411:INFO:              pandas: 1.5.3
+2023-03-01 13:45:31,411:INFO:              jinja2: 3.1.2
+2023-03-01 13:45:31,411:INFO:               scipy: 1.10.1
+2023-03-01 13:45:31,411:INFO:              joblib: 1.2.0
+2023-03-01 13:45:31,411:INFO:             sklearn: 1.2.1
+2023-03-01 13:45:31,411:INFO:                pyod: 1.0.7
+2023-03-01 13:45:31,411:INFO:            imblearn: 0.10.1
+2023-03-01 13:45:31,411:INFO:   category_encoders: 2.6.0
+2023-03-01 13:45:31,411:INFO:            lightgbm: 3.3.5
+2023-03-01 13:45:31,411:INFO:               numba: 0.56.4
+2023-03-01 13:45:31,412:INFO:            requests: 2.28.2
+2023-03-01 13:45:31,412:INFO:          matplotlib: 3.7.0
+2023-03-01 13:45:31,412:INFO:          scikitplot: 0.3.7
+2023-03-01 13:45:31,412:INFO:         yellowbrick: 1.5
+2023-03-01 13:45:31,412:INFO:              plotly: 5.13.0
+2023-03-01 13:45:31,412:INFO:             kaleido: 0.2.1
+2023-03-01 13:45:31,412:INFO:         statsmodels: 0.13.5
+2023-03-01 13:45:31,412:INFO:              sktime: 0.16.1
+2023-03-01 13:45:31,412:INFO:               tbats: 1.1.2
+2023-03-01 13:45:31,412:INFO:            pmdarima: 2.0.2
+2023-03-01 13:45:31,412:INFO:              psutil: 5.9.4
+2023-03-01 13:45:31,412:INFO:PyCaret optional dependencies:
+2023-03-01 13:45:31,438:INFO:                shap: Not installed
+2023-03-01 13:45:31,438:INFO:           interpret: Not installed
+2023-03-01 13:45:31,438:INFO:                umap: Not installed
+2023-03-01 13:45:31,438:INFO:    pandas_profiling: Not installed
+2023-03-01 13:45:31,438:INFO:  explainerdashboard: Not installed
+2023-03-01 13:45:31,438:INFO:             autoviz: Not installed
+2023-03-01 13:45:31,438:INFO:           fairlearn: Not installed
+2023-03-01 13:45:31,438:INFO:             xgboost: Not installed
+2023-03-01 13:45:31,438:INFO:            catboost: Not installed
+2023-03-01 13:45:31,438:INFO:              kmodes: Not installed
+2023-03-01 13:45:31,438:INFO:             mlxtend: Not installed
+2023-03-01 13:45:31,438:INFO:       statsforecast: Not installed
+2023-03-01 13:45:31,438:INFO:        tune_sklearn: Not installed
+2023-03-01 13:45:31,438:INFO:                 ray: Not installed
+2023-03-01 13:45:31,438:INFO:            hyperopt: Not installed
+2023-03-01 13:45:31,438:INFO:              optuna: Not installed
+2023-03-01 13:45:31,438:INFO:               skopt: Not installed
+2023-03-01 13:45:31,439:INFO:              mlflow: Not installed
+2023-03-01 13:45:31,439:INFO:              gradio: Not installed
+2023-03-01 13:45:31,439:INFO:             fastapi: Not installed
+2023-03-01 13:45:31,439:INFO:             uvicorn: Not installed
+2023-03-01 13:45:31,439:INFO:              m2cgen: Not installed
+2023-03-01 13:45:31,439:INFO:           evidently: Not installed
+2023-03-01 13:45:31,439:INFO:               fugue: Not installed
+2023-03-01 13:45:31,439:INFO:           streamlit: 1.19.0
+2023-03-01 13:45:31,439:INFO:             prophet: Not installed
+2023-03-01 13:45:31,439:INFO:None
+2023-03-01 13:45:31,439:INFO:Set up data.
+2023-03-01 13:45:31,488:INFO:Set up train/test split.
+2023-03-01 13:45:31,517:INFO:Set up index.
+2023-03-01 13:45:31,518:INFO:Set up folding strategy.
+2023-03-01 13:45:31,518:INFO:Assigning column types.
+2023-03-01 13:45:31,524:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2023-03-01 13:45:31,580:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2023-03-01 13:45:31,584:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2023-03-01 13:45:31,626:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2023-03-01 13:45:31,740:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2023-03-01 13:45:31,845:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2023-03-01 13:45:31,847:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2023-03-01 13:45:31,914:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2023-03-01 13:45:31,915:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2023-03-01 13:45:31,915:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2023-03-01 13:45:31,994:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2023-03-01 13:45:32,039:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2023-03-01 13:45:32,040:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2023-03-01 13:45:32,108:INFO:Engine for model 'rbfsvm' has not been set explicitly, hence returning None.
+2023-03-01 13:45:32,147:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2023-03-01 13:45:32,148:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2023-03-01 13:45:32,148:INFO:Engine successfully changes for model 'rbfsvm' to 'sklearn'.
+2023-03-01 13:45:32,277:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2023-03-01 13:45:32,277:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2023-03-01 13:45:32,397:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2023-03-01 13:45:32,398:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2023-03-01 13:45:32,411:INFO:Preparing preprocessing pipeline...
+2023-03-01 13:45:32,412:INFO:Set up column name cleaning.
+2023-03-01 13:45:32,413:INFO:Set up label encoding.
+2023-03-01 13:45:32,413:INFO:Set up date feature engineering.
+2023-03-01 13:45:32,413:INFO:Set up simple imputation.
+2023-03-01 13:45:32,425:INFO:Set up encoding of ordinal features.
+2023-03-01 13:45:32,436:INFO:Set up encoding of categorical features.
+2023-03-01 13:45:33,211:INFO:Finished creating preprocessing pipeline.
+2023-03-01 13:45:33,299:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\acer\AppData\Local\Temp\joblib),
+         steps=[('clean_column_names',
+                 TransformerWrapper(exclude=None, include=None,
+                                    transformer=CleanColumnNames(match='[\\]\\[\\,\\{\\}\\"\\:]+'))),
+                ('label_encoding',
+                 TransformerWrapperWithInverse(exclude=None, include=None,
+                                               transformer=LabelEncoder())),
+                ('date_feature_extractor',
+                 Trans...
+                                             'PREV_INSTITUTION_NAME',
+                                             'INSTITUTION_PROVINCE_ID',
+                                             'INSTITUTION_PROVINCE_NAME'],
+                                    transformer=LeaveOneOutEncoder(cols=['STUDENT_ID',
+                                                                         'PROVINCE_NAME_THAI',
+                                                                         'PREV_INSTITUTION_NAME',
+                                                                         'INSTITUTION_PROVINCE_ID',
+                                                                         'INSTITUTION_PROVINCE_NAME'],
+                                                                   drop_invariant=False,
+                                                                   handle_missing='return_nan',
+                                                                   handle_unknown='value',
+                                                                   random_state=1343,
+                                                                   return_df=True,
+                                                                   sigma=None,
+                                                                   verbose=0)))],
+         verbose=False)
+2023-03-01 13:45:33,299:INFO:Creating final display dataframe.
+2023-03-01 13:45:35,046:INFO:Setup _display_container:                     Description             Value
+0                    Session id              1343
+1                        Target      STUDY_STATUS
+2                   Target type            Binary
+3                Target mapping        G: 0, R: 1
+4           Original data shape         (700, 60)
+5        Transformed data shape        (700, 347)
+6   Transformed train set shape        (489, 347)
+7    Transformed test set shape        (211, 347)
+8              Ordinal features                 9
+9              Numeric features                25
+10                Date features                 1
+11         Categorical features                33
+12     Rows with missing values             65.0%
+13                   Preprocess              True
+14              Imputation type            simple
+15           Numeric imputation              mean
+16       Categorical imputation              mode
+17     Maximum one-hot encoding                25
+18              Encoding method              None
+19               Fold Generator   StratifiedKFold
+20                  Fold Number                10
+21                     CPU Jobs                -1
+22                      Use GPU             False
+23               Log Experiment             False
+24              Experiment Name  clf-default-name
+25                          USI              151f
+2023-03-01 13:45:35,151:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2023-03-01 13:45:35,151:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2023-03-01 13:45:35,228:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2023-03-01 13:45:35,229:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2023-03-01 13:45:35,229:INFO:setup() successfully completed in 3.83s...............
+2023-03-01 13:45:35,310:INFO:Initializing compare_models()
+2023-03-01 13:45:35,311:INFO:compare_models(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, include=None, fold=None, round=4, cross_validation=True, sort=Accuracy, n_select=1, budget_time=None, turbo=True, errors=ignore, fit_kwargs=None, groups=None, experiment_custom_tags=None, probability_threshold=None, verbose=True, parallel=None, caller_params={'self': <pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, 'include': None, 'exclude': None, 'fold': None, 'round': 4, 'cross_validation': True, 'sort': 'Accuracy', 'n_select': 1, 'budget_time': None, 'turbo': True, 'errors': 'ignore', 'fit_kwargs': None, 'groups': None, 'experiment_custom_tags': None, 'probability_threshold': None, 'engine': None, 'verbose': True, 'parallel': None, '__class__': <class 'pycaret.classification.oop.ClassificationExperiment'>}, exclude=None)
+2023-03-01 13:45:35,311:INFO:Checking exceptions
+2023-03-01 13:45:35,321:INFO:Preparing display monitor
+2023-03-01 13:45:35,364:INFO:Initializing Logistic Regression
+2023-03-01 13:45:35,365:INFO:Total runtime is 1.6621748606363933e-05 minutes
+2023-03-01 13:45:35,372:INFO:SubProcess create_model() called ==================================
+2023-03-01 13:45:35,372:INFO:Initializing create_model()
+2023-03-01 13:45:35,372:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, estimator=lr, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000026A24E2F430>, model_only=True, return_train_score=False, kwargs={})
+2023-03-01 13:45:35,373:INFO:Checking exceptions
+2023-03-01 13:45:35,373:INFO:Importing libraries
+2023-03-01 13:45:35,373:INFO:Copying training dataset
+2023-03-01 13:45:35,388:INFO:Defining folds
+2023-03-01 13:45:35,388:INFO:Declaring metric variables
+2023-03-01 13:45:35,393:INFO:Importing untrained model
+2023-03-01 13:45:35,398:INFO:Logistic Regression Imported successfully
+2023-03-01 13:45:35,410:INFO:Starting cross validation
+2023-03-01 13:45:35,418:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2023-03-01 13:45:45,188:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_logistic.py:458: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+
+2023-03-01 13:45:45,301:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_logistic.py:458: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+
+2023-03-01 13:45:45,335:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_logistic.py:458: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+
+2023-03-01 13:45:45,403:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_logistic.py:458: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+
+2023-03-01 13:45:45,421:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_logistic.py:458: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+
+2023-03-01 13:45:45,452:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_logistic.py:458: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+
+2023-03-01 13:45:45,626:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_logistic.py:458: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+
+2023-03-01 13:45:45,949:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_logistic.py:458: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+
+2023-03-01 13:45:47,575:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.67s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:47,607:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.68s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:47,612:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.70s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:47,634:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.86s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:47,692:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.67s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:47,766:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.82s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:48,051:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.82s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:48,324:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.72s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:49,491:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_logistic.py:458: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+
+2023-03-01 13:45:49,567:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_logistic.py:458: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+
+2023-03-01 13:45:50,621:INFO:Calculating mean and std
+2023-03-01 13:45:50,624:INFO:Creating metrics dataframe
+2023-03-01 13:45:50,637:INFO:Uploading results into container
+2023-03-01 13:45:50,637:INFO:Uploading model into container now
+2023-03-01 13:45:50,638:INFO:_master_model_container: 1
+2023-03-01 13:45:50,638:INFO:_display_container: 2
+2023-03-01 13:45:50,640:INFO:LogisticRegression(C=1.0, class_weight=None, dual=False, fit_intercept=True,
+                   intercept_scaling=1, l1_ratio=None, max_iter=1000,
+                   multi_class='auto', n_jobs=None, penalty='l2',
+                   random_state=1343, solver='lbfgs', tol=0.0001, verbose=0,
+                   warm_start=False)
+2023-03-01 13:45:50,641:INFO:create_model() successfully completed......................................
+2023-03-01 13:45:50,753:INFO:SubProcess create_model() end ==================================
+2023-03-01 13:45:50,754:INFO:Creating metrics dataframe
+2023-03-01 13:45:50,764:INFO:Initializing K Neighbors Classifier
+2023-03-01 13:45:50,764:INFO:Total runtime is 0.25666393438975016 minutes
+2023-03-01 13:45:50,769:INFO:SubProcess create_model() called ==================================
+2023-03-01 13:45:50,769:INFO:Initializing create_model()
+2023-03-01 13:45:50,770:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, estimator=knn, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000026A24E2F430>, model_only=True, return_train_score=False, kwargs={})
+2023-03-01 13:45:50,770:INFO:Checking exceptions
+2023-03-01 13:45:50,770:INFO:Importing libraries
+2023-03-01 13:45:50,770:INFO:Copying training dataset
+2023-03-01 13:45:50,780:INFO:Defining folds
+2023-03-01 13:45:50,780:INFO:Declaring metric variables
+2023-03-01 13:45:50,785:INFO:Importing untrained model
+2023-03-01 13:45:50,793:INFO:K Neighbors Classifier Imported successfully
+2023-03-01 13:45:50,802:INFO:Starting cross validation
+2023-03-01 13:45:50,806:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2023-03-01 13:45:53,891:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.59s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:53,901:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.55s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:53,907:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.61s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:53,931:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.59s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:53,940:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.56s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:53,953:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.58s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:53,965:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.60s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:53,987:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.57s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:55,713:INFO:Calculating mean and std
+2023-03-01 13:45:55,715:INFO:Creating metrics dataframe
+2023-03-01 13:45:55,720:INFO:Uploading results into container
+2023-03-01 13:45:55,722:INFO:Uploading model into container now
+2023-03-01 13:45:55,722:INFO:_master_model_container: 2
+2023-03-01 13:45:55,722:INFO:_display_container: 2
+2023-03-01 13:45:55,722:INFO:KNeighborsClassifier(algorithm='auto', leaf_size=30, metric='minkowski',
+                     metric_params=None, n_jobs=-1, n_neighbors=5, p=2,
+                     weights='uniform')
+2023-03-01 13:45:55,723:INFO:create_model() successfully completed......................................
+2023-03-01 13:45:55,816:INFO:SubProcess create_model() end ==================================
+2023-03-01 13:45:55,816:INFO:Creating metrics dataframe
+2023-03-01 13:45:55,828:INFO:Initializing Naive Bayes
+2023-03-01 13:45:55,829:INFO:Total runtime is 0.3410618662834167 minutes
+2023-03-01 13:45:55,833:INFO:SubProcess create_model() called ==================================
+2023-03-01 13:45:55,833:INFO:Initializing create_model()
+2023-03-01 13:45:55,834:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, estimator=nb, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000026A24E2F430>, model_only=True, return_train_score=False, kwargs={})
+2023-03-01 13:45:55,834:INFO:Checking exceptions
+2023-03-01 13:45:55,834:INFO:Importing libraries
+2023-03-01 13:45:55,834:INFO:Copying training dataset
+2023-03-01 13:45:55,843:INFO:Defining folds
+2023-03-01 13:45:55,844:INFO:Declaring metric variables
+2023-03-01 13:45:55,851:INFO:Importing untrained model
+2023-03-01 13:45:55,858:INFO:Naive Bayes Imported successfully
+2023-03-01 13:45:55,865:INFO:Starting cross validation
+2023-03-01 13:45:55,873:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2023-03-01 13:45:58,158:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.60s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:58,200:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.60s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:58,200:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.59s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:58,252:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.62s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:58,269:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.60s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:58,460:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.54s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:58,476:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.59s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:45:59,807:INFO:Calculating mean and std
+2023-03-01 13:45:59,809:INFO:Creating metrics dataframe
+2023-03-01 13:45:59,813:INFO:Uploading results into container
+2023-03-01 13:45:59,813:INFO:Uploading model into container now
+2023-03-01 13:45:59,814:INFO:_master_model_container: 3
+2023-03-01 13:45:59,814:INFO:_display_container: 2
+2023-03-01 13:45:59,814:INFO:GaussianNB(priors=None, var_smoothing=1e-09)
+2023-03-01 13:45:59,814:INFO:create_model() successfully completed......................................
+2023-03-01 13:45:59,913:INFO:SubProcess create_model() end ==================================
+2023-03-01 13:45:59,913:INFO:Creating metrics dataframe
+2023-03-01 13:45:59,929:INFO:Initializing Decision Tree Classifier
+2023-03-01 13:45:59,929:INFO:Total runtime is 0.4094109654426574 minutes
+2023-03-01 13:45:59,934:INFO:SubProcess create_model() called ==================================
+2023-03-01 13:45:59,934:INFO:Initializing create_model()
+2023-03-01 13:45:59,935:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, estimator=dt, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000026A24E2F430>, model_only=True, return_train_score=False, kwargs={})
+2023-03-01 13:45:59,935:INFO:Checking exceptions
+2023-03-01 13:45:59,935:INFO:Importing libraries
+2023-03-01 13:45:59,935:INFO:Copying training dataset
+2023-03-01 13:45:59,948:INFO:Defining folds
+2023-03-01 13:45:59,948:INFO:Declaring metric variables
+2023-03-01 13:45:59,955:INFO:Importing untrained model
+2023-03-01 13:45:59,961:INFO:Decision Tree Classifier Imported successfully
+2023-03-01 13:45:59,972:INFO:Starting cross validation
+2023-03-01 13:45:59,977:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2023-03-01 13:46:02,163:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.56s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:02,197:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.58s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:02,200:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.60s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:02,205:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.60s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:02,220:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.59s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:02,267:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.59s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:02,497:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.59s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:02,565:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.63s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:03,860:INFO:Calculating mean and std
+2023-03-01 13:46:03,865:INFO:Creating metrics dataframe
+2023-03-01 13:46:03,870:INFO:Uploading results into container
+2023-03-01 13:46:03,871:INFO:Uploading model into container now
+2023-03-01 13:46:03,871:INFO:_master_model_container: 4
+2023-03-01 13:46:03,871:INFO:_display_container: 2
+2023-03-01 13:46:03,872:INFO:DecisionTreeClassifier(ccp_alpha=0.0, class_weight=None, criterion='gini',
+                       max_depth=None, max_features=None, max_leaf_nodes=None,
+                       min_impurity_decrease=0.0, min_samples_leaf=1,
+                       min_samples_split=2, min_weight_fraction_leaf=0.0,
+                       random_state=1343, splitter='best')
+2023-03-01 13:46:03,872:INFO:create_model() successfully completed......................................
+2023-03-01 13:46:03,971:INFO:SubProcess create_model() end ==================================
+2023-03-01 13:46:03,972:INFO:Creating metrics dataframe
+2023-03-01 13:46:03,986:INFO:Initializing SVM - Linear Kernel
+2023-03-01 13:46:03,986:INFO:Total runtime is 0.47702811956405633 minutes
+2023-03-01 13:46:03,989:INFO:SubProcess create_model() called ==================================
+2023-03-01 13:46:03,990:INFO:Initializing create_model()
+2023-03-01 13:46:03,990:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, estimator=svm, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000026A24E2F430>, model_only=True, return_train_score=False, kwargs={})
+2023-03-01 13:46:03,990:INFO:Checking exceptions
+2023-03-01 13:46:03,990:INFO:Importing libraries
+2023-03-01 13:46:03,990:INFO:Copying training dataset
+2023-03-01 13:46:04,002:INFO:Defining folds
+2023-03-01 13:46:04,002:INFO:Declaring metric variables
+2023-03-01 13:46:04,006:INFO:Importing untrained model
+2023-03-01 13:46:04,017:INFO:SVM - Linear Kernel Imported successfully
+2023-03-01 13:46:04,026:INFO:Starting cross validation
+2023-03-01 13:46:04,033:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2023-03-01 13:46:06,183:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.58s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:06,227:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.59s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:06,279:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.57s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:06,280:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.64s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:06,282:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.58s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:06,331:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.62s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:06,335:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.57s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:08,175:INFO:Calculating mean and std
+2023-03-01 13:46:08,179:INFO:Creating metrics dataframe
+2023-03-01 13:46:08,185:INFO:Uploading results into container
+2023-03-01 13:46:08,186:INFO:Uploading model into container now
+2023-03-01 13:46:08,187:INFO:_master_model_container: 5
+2023-03-01 13:46:08,187:INFO:_display_container: 2
+2023-03-01 13:46:08,188:INFO:SGDClassifier(alpha=0.0001, average=False, class_weight=None,
+              early_stopping=False, epsilon=0.1, eta0=0.001, fit_intercept=True,
+              l1_ratio=0.15, learning_rate='optimal', loss='hinge',
+              max_iter=1000, n_iter_no_change=5, n_jobs=-1, penalty='l2',
+              power_t=0.5, random_state=1343, shuffle=True, tol=0.001,
+              validation_fraction=0.1, verbose=0, warm_start=False)
+2023-03-01 13:46:08,189:INFO:create_model() successfully completed......................................
+2023-03-01 13:46:08,310:INFO:SubProcess create_model() end ==================================
+2023-03-01 13:46:08,310:INFO:Creating metrics dataframe
+2023-03-01 13:46:08,352:INFO:Initializing Ridge Classifier
+2023-03-01 13:46:08,352:INFO:Total runtime is 0.5497944911321003 minutes
+2023-03-01 13:46:08,367:INFO:SubProcess create_model() called ==================================
+2023-03-01 13:46:08,367:INFO:Initializing create_model()
+2023-03-01 13:46:08,368:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, estimator=ridge, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000026A24E2F430>, model_only=True, return_train_score=False, kwargs={})
+2023-03-01 13:46:08,368:INFO:Checking exceptions
+2023-03-01 13:46:08,369:INFO:Importing libraries
+2023-03-01 13:46:08,369:INFO:Copying training dataset
+2023-03-01 13:46:08,386:INFO:Defining folds
+2023-03-01 13:46:08,386:INFO:Declaring metric variables
+2023-03-01 13:46:08,393:INFO:Importing untrained model
+2023-03-01 13:46:08,402:INFO:Ridge Classifier Imported successfully
+2023-03-01 13:46:08,416:INFO:Starting cross validation
+2023-03-01 13:46:08,420:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2023-03-01 13:46:11,232:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.86s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:11,277:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.81s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:11,301:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.84s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:11,800:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.77s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:11,809:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.84s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:11,887:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.82s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:12,256:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.72s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:12,379:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.59s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:13,626:INFO:Calculating mean and std
+2023-03-01 13:46:13,628:INFO:Creating metrics dataframe
+2023-03-01 13:46:13,633:INFO:Uploading results into container
+2023-03-01 13:46:13,633:INFO:Uploading model into container now
+2023-03-01 13:46:13,634:INFO:_master_model_container: 6
+2023-03-01 13:46:13,634:INFO:_display_container: 2
+2023-03-01 13:46:13,634:INFO:RidgeClassifier(alpha=1.0, class_weight=None, copy_X=True, fit_intercept=True,
+                max_iter=None, positive=False, random_state=1343, solver='auto',
+                tol=0.0001)
+2023-03-01 13:46:13,634:INFO:create_model() successfully completed......................................
+2023-03-01 13:46:13,736:INFO:SubProcess create_model() end ==================================
+2023-03-01 13:46:13,736:INFO:Creating metrics dataframe
+2023-03-01 13:46:13,752:INFO:Initializing Random Forest Classifier
+2023-03-01 13:46:13,752:INFO:Total runtime is 0.6397926966349283 minutes
+2023-03-01 13:46:13,760:INFO:SubProcess create_model() called ==================================
+2023-03-01 13:46:13,761:INFO:Initializing create_model()
+2023-03-01 13:46:13,761:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, estimator=rf, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000026A24E2F430>, model_only=True, return_train_score=False, kwargs={})
+2023-03-01 13:46:13,761:INFO:Checking exceptions
+2023-03-01 13:46:13,761:INFO:Importing libraries
+2023-03-01 13:46:13,762:INFO:Copying training dataset
+2023-03-01 13:46:13,770:INFO:Defining folds
+2023-03-01 13:46:13,773:INFO:Declaring metric variables
+2023-03-01 13:46:13,780:INFO:Importing untrained model
+2023-03-01 13:46:13,792:INFO:Random Forest Classifier Imported successfully
+2023-03-01 13:46:13,804:INFO:Starting cross validation
+2023-03-01 13:46:13,810:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2023-03-01 13:46:15,511:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:223: UserWarning: Persisting input arguments took 0.59s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  fitted_transformer = self._memory_fit(
+
+2023-03-01 13:46:16,313:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:252: UserWarning: Persisting input arguments took 0.66s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  fitted_estimator = self._memory_fit(
+
+2023-03-01 13:46:16,331:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:252: UserWarning: Persisting input arguments took 0.68s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  fitted_estimator = self._memory_fit(
+
+2023-03-01 13:46:16,348:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:252: UserWarning: Persisting input arguments took 0.68s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  fitted_estimator = self._memory_fit(
+
+2023-03-01 13:46:16,694:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:252: UserWarning: Persisting input arguments took 0.52s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  fitted_estimator = self._memory_fit(
+
+2023-03-01 13:46:16,781:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:252: UserWarning: Persisting input arguments took 0.54s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  fitted_estimator = self._memory_fit(
+
+2023-03-01 13:46:18,315:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.93s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:18,383:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 1.00s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:18,386:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.91s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:18,631:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.97s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:18,805:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 1.03s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:18,833:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 1.06s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:19,013:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 1.18s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:19,077:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 1.02s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:21,653:INFO:Calculating mean and std
+2023-03-01 13:46:21,654:INFO:Creating metrics dataframe
+2023-03-01 13:46:21,658:INFO:Uploading results into container
+2023-03-01 13:46:21,659:INFO:Uploading model into container now
+2023-03-01 13:46:21,659:INFO:_master_model_container: 7
+2023-03-01 13:46:21,660:INFO:_display_container: 2
+2023-03-01 13:46:21,660:INFO:RandomForestClassifier(bootstrap=True, ccp_alpha=0.0, class_weight=None,
+                       criterion='gini', max_depth=None, max_features='sqrt',
+                       max_leaf_nodes=None, max_samples=None,
+                       min_impurity_decrease=0.0, min_samples_leaf=1,
+                       min_samples_split=2, min_weight_fraction_leaf=0.0,
+                       n_estimators=100, n_jobs=-1, oob_score=False,
+                       random_state=1343, verbose=0, warm_start=False)
+2023-03-01 13:46:21,660:INFO:create_model() successfully completed......................................
+2023-03-01 13:46:21,774:INFO:SubProcess create_model() end ==================================
+2023-03-01 13:46:21,775:INFO:Creating metrics dataframe
+2023-03-01 13:46:21,794:INFO:Initializing Quadratic Discriminant Analysis
+2023-03-01 13:46:21,794:INFO:Total runtime is 0.7738323847452799 minutes
+2023-03-01 13:46:21,803:INFO:SubProcess create_model() called ==================================
+2023-03-01 13:46:21,804:INFO:Initializing create_model()
+2023-03-01 13:46:21,804:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, estimator=qda, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000026A24E2F430>, model_only=True, return_train_score=False, kwargs={})
+2023-03-01 13:46:21,804:INFO:Checking exceptions
+2023-03-01 13:46:21,804:INFO:Importing libraries
+2023-03-01 13:46:21,804:INFO:Copying training dataset
+2023-03-01 13:46:21,820:INFO:Defining folds
+2023-03-01 13:46:21,821:INFO:Declaring metric variables
+2023-03-01 13:46:21,832:INFO:Importing untrained model
+2023-03-01 13:46:21,843:INFO:Quadratic Discriminant Analysis Imported successfully
+2023-03-01 13:46:21,866:INFO:Starting cross validation
+2023-03-01 13:46:21,872:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2023-03-01 13:46:23,020:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\discriminant_analysis.py:926: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2023-03-01 13:46:23,029:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\discriminant_analysis.py:926: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2023-03-01 13:46:23,034:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\discriminant_analysis.py:926: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2023-03-01 13:46:23,059:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\discriminant_analysis.py:926: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2023-03-01 13:46:23,109:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\discriminant_analysis.py:926: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2023-03-01 13:46:23,119:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\discriminant_analysis.py:926: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2023-03-01 13:46:23,135:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\discriminant_analysis.py:926: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2023-03-01 13:46:23,462:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\discriminant_analysis.py:926: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2023-03-01 13:46:24,489:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.68s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:24,497:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.69s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:24,524:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.66s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:24,554:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.69s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:24,572:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.71s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:24,593:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.71s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:24,854:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.67s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:24,883:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.70s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:25,356:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\discriminant_analysis.py:926: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2023-03-01 13:46:25,404:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\discriminant_analysis.py:926: UserWarning: Variables are collinear
+  warnings.warn("Variables are collinear")
+
+2023-03-01 13:46:26,051:INFO:Calculating mean and std
+2023-03-01 13:46:26,053:INFO:Creating metrics dataframe
+2023-03-01 13:46:26,057:INFO:Uploading results into container
+2023-03-01 13:46:26,058:INFO:Uploading model into container now
+2023-03-01 13:46:26,062:INFO:_master_model_container: 8
+2023-03-01 13:46:26,063:INFO:_display_container: 2
+2023-03-01 13:46:26,063:INFO:QuadraticDiscriminantAnalysis(priors=None, reg_param=0.0,
+                              store_covariance=False, tol=0.0001)
+2023-03-01 13:46:26,063:INFO:create_model() successfully completed......................................
+2023-03-01 13:46:26,164:INFO:SubProcess create_model() end ==================================
+2023-03-01 13:46:26,164:INFO:Creating metrics dataframe
+2023-03-01 13:46:26,174:INFO:Initializing Ada Boost Classifier
+2023-03-01 13:46:26,175:INFO:Total runtime is 0.8468402028083801 minutes
+2023-03-01 13:46:26,184:INFO:SubProcess create_model() called ==================================
+2023-03-01 13:46:26,185:INFO:Initializing create_model()
+2023-03-01 13:46:26,185:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, estimator=ada, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000026A24E2F430>, model_only=True, return_train_score=False, kwargs={})
+2023-03-01 13:46:26,185:INFO:Checking exceptions
+2023-03-01 13:46:26,186:INFO:Importing libraries
+2023-03-01 13:46:26,186:INFO:Copying training dataset
+2023-03-01 13:46:26,199:INFO:Defining folds
+2023-03-01 13:46:26,199:INFO:Declaring metric variables
+2023-03-01 13:46:26,205:INFO:Importing untrained model
+2023-03-01 13:46:26,214:INFO:Ada Boost Classifier Imported successfully
+2023-03-01 13:46:26,223:INFO:Starting cross validation
+2023-03-01 13:46:26,230:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2023-03-01 13:46:28,589:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.70s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:28,667:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.67s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:28,682:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.67s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:28,712:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.63s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:28,727:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.69s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:28,738:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.64s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:28,766:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.72s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:29,016:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.64s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:30,323:INFO:Calculating mean and std
+2023-03-01 13:46:30,326:INFO:Creating metrics dataframe
+2023-03-01 13:46:30,329:INFO:Uploading results into container
+2023-03-01 13:46:30,330:INFO:Uploading model into container now
+2023-03-01 13:46:30,330:INFO:_master_model_container: 9
+2023-03-01 13:46:30,330:INFO:_display_container: 2
+2023-03-01 13:46:30,331:INFO:AdaBoostClassifier(algorithm='SAMME.R', base_estimator='deprecated',
+                   estimator=None, learning_rate=1.0, n_estimators=50,
+                   random_state=1343)
+2023-03-01 13:46:30,331:INFO:create_model() successfully completed......................................
+2023-03-01 13:46:30,436:INFO:SubProcess create_model() end ==================================
+2023-03-01 13:46:30,436:INFO:Creating metrics dataframe
+2023-03-01 13:46:30,451:INFO:Initializing Gradient Boosting Classifier
+2023-03-01 13:46:30,451:INFO:Total runtime is 0.9181056181589762 minutes
+2023-03-01 13:46:30,457:INFO:SubProcess create_model() called ==================================
+2023-03-01 13:46:30,458:INFO:Initializing create_model()
+2023-03-01 13:46:30,458:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, estimator=gbc, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000026A24E2F430>, model_only=True, return_train_score=False, kwargs={})
+2023-03-01 13:46:30,458:INFO:Checking exceptions
+2023-03-01 13:46:30,458:INFO:Importing libraries
+2023-03-01 13:46:30,458:INFO:Copying training dataset
+2023-03-01 13:46:30,469:INFO:Defining folds
+2023-03-01 13:46:30,469:INFO:Declaring metric variables
+2023-03-01 13:46:30,478:INFO:Importing untrained model
+2023-03-01 13:46:30,483:INFO:Gradient Boosting Classifier Imported successfully
+2023-03-01 13:46:30,497:INFO:Starting cross validation
+2023-03-01 13:46:30,501:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2023-03-01 13:46:33,779:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.69s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:33,802:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.68s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:33,819:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.70s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:33,837:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.70s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:33,873:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.72s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:33,882:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.78s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:33,915:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.69s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:33,919:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.71s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:35,958:INFO:Calculating mean and std
+2023-03-01 13:46:35,960:INFO:Creating metrics dataframe
+2023-03-01 13:46:35,963:INFO:Uploading results into container
+2023-03-01 13:46:35,964:INFO:Uploading model into container now
+2023-03-01 13:46:35,964:INFO:_master_model_container: 10
+2023-03-01 13:46:35,964:INFO:_display_container: 2
+2023-03-01 13:46:35,965:INFO:GradientBoostingClassifier(ccp_alpha=0.0, criterion='friedman_mse', init=None,
+                           learning_rate=0.1, loss='log_loss', max_depth=3,
+                           max_features=None, max_leaf_nodes=None,
+                           min_impurity_decrease=0.0, min_samples_leaf=1,
+                           min_samples_split=2, min_weight_fraction_leaf=0.0,
+                           n_estimators=100, n_iter_no_change=None,
+                           random_state=1343, subsample=1.0, tol=0.0001,
+                           validation_fraction=0.1, verbose=0,
+                           warm_start=False)
+2023-03-01 13:46:35,965:INFO:create_model() successfully completed......................................
+2023-03-01 13:46:36,061:INFO:SubProcess create_model() end ==================================
+2023-03-01 13:46:36,061:INFO:Creating metrics dataframe
+2023-03-01 13:46:36,080:INFO:Initializing Linear Discriminant Analysis
+2023-03-01 13:46:36,080:INFO:Total runtime is 1.0119234720865884 minutes
+2023-03-01 13:46:36,086:INFO:SubProcess create_model() called ==================================
+2023-03-01 13:46:36,087:INFO:Initializing create_model()
+2023-03-01 13:46:36,087:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, estimator=lda, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000026A24E2F430>, model_only=True, return_train_score=False, kwargs={})
+2023-03-01 13:46:36,087:INFO:Checking exceptions
+2023-03-01 13:46:36,087:INFO:Importing libraries
+2023-03-01 13:46:36,087:INFO:Copying training dataset
+2023-03-01 13:46:36,096:INFO:Defining folds
+2023-03-01 13:46:36,096:INFO:Declaring metric variables
+2023-03-01 13:46:36,103:INFO:Importing untrained model
+2023-03-01 13:46:36,110:INFO:Linear Discriminant Analysis Imported successfully
+2023-03-01 13:46:36,122:INFO:Starting cross validation
+2023-03-01 13:46:36,127:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2023-03-01 13:46:38,689:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.67s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:38,689:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.70s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:38,839:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.61s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:38,918:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.67s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:38,961:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.63s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:39,019:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.61s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:39,034:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.61s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:39,044:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.65s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:40,383:INFO:Calculating mean and std
+2023-03-01 13:46:40,385:INFO:Creating metrics dataframe
+2023-03-01 13:46:40,390:INFO:Uploading results into container
+2023-03-01 13:46:40,391:INFO:Uploading model into container now
+2023-03-01 13:46:40,391:INFO:_master_model_container: 11
+2023-03-01 13:46:40,391:INFO:_display_container: 2
+2023-03-01 13:46:40,392:INFO:LinearDiscriminantAnalysis(covariance_estimator=None, n_components=None,
+                           priors=None, shrinkage=None, solver='svd',
+                           store_covariance=False, tol=0.0001)
+2023-03-01 13:46:40,392:INFO:create_model() successfully completed......................................
+2023-03-01 13:46:40,483:INFO:SubProcess create_model() end ==================================
+2023-03-01 13:46:40,484:INFO:Creating metrics dataframe
+2023-03-01 13:46:40,496:INFO:Initializing Extra Trees Classifier
+2023-03-01 13:46:40,496:INFO:Total runtime is 1.0855231602986652 minutes
+2023-03-01 13:46:40,502:INFO:SubProcess create_model() called ==================================
+2023-03-01 13:46:40,502:INFO:Initializing create_model()
+2023-03-01 13:46:40,502:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, estimator=et, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000026A24E2F430>, model_only=True, return_train_score=False, kwargs={})
+2023-03-01 13:46:40,502:INFO:Checking exceptions
+2023-03-01 13:46:40,502:INFO:Importing libraries
+2023-03-01 13:46:40,503:INFO:Copying training dataset
+2023-03-01 13:46:40,510:INFO:Defining folds
+2023-03-01 13:46:40,510:INFO:Declaring metric variables
+2023-03-01 13:46:40,514:INFO:Importing untrained model
+2023-03-01 13:46:40,522:INFO:Extra Trees Classifier Imported successfully
+2023-03-01 13:46:40,530:INFO:Starting cross validation
+2023-03-01 13:46:40,536:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2023-03-01 13:46:43,898:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.71s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:43,929:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.71s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:43,930:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.73s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:43,969:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.73s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:43,974:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.72s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:43,991:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.71s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:44,087:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.76s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:44,437:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 0.81s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:46,386:INFO:Calculating mean and std
+2023-03-01 13:46:46,388:INFO:Creating metrics dataframe
+2023-03-01 13:46:46,391:INFO:Uploading results into container
+2023-03-01 13:46:46,392:INFO:Uploading model into container now
+2023-03-01 13:46:46,392:INFO:_master_model_container: 12
+2023-03-01 13:46:46,392:INFO:_display_container: 2
+2023-03-01 13:46:46,393:INFO:ExtraTreesClassifier(bootstrap=False, ccp_alpha=0.0, class_weight=None,
+                     criterion='gini', max_depth=None, max_features='sqrt',
+                     max_leaf_nodes=None, max_samples=None,
+                     min_impurity_decrease=0.0, min_samples_leaf=1,
+                     min_samples_split=2, min_weight_fraction_leaf=0.0,
+                     n_estimators=100, n_jobs=-1, oob_score=False,
+                     random_state=1343, verbose=0, warm_start=False)
+2023-03-01 13:46:46,393:INFO:create_model() successfully completed......................................
+2023-03-01 13:46:46,486:INFO:SubProcess create_model() end ==================================
+2023-03-01 13:46:46,486:INFO:Creating metrics dataframe
+2023-03-01 13:46:46,503:INFO:Initializing Light Gradient Boosting Machine
+2023-03-01 13:46:46,503:INFO:Total runtime is 1.1856409152348835 minutes
+2023-03-01 13:46:46,507:INFO:SubProcess create_model() called ==================================
+2023-03-01 13:46:46,508:INFO:Initializing create_model()
+2023-03-01 13:46:46,508:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, estimator=lightgbm, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000026A24E2F430>, model_only=True, return_train_score=False, kwargs={})
+2023-03-01 13:46:46,509:INFO:Checking exceptions
+2023-03-01 13:46:46,509:INFO:Importing libraries
+2023-03-01 13:46:46,509:INFO:Copying training dataset
+2023-03-01 13:46:46,518:INFO:Defining folds
+2023-03-01 13:46:46,518:INFO:Declaring metric variables
+2023-03-01 13:46:46,522:INFO:Importing untrained model
+2023-03-01 13:46:46,528:INFO:Light Gradient Boosting Machine Imported successfully
+2023-03-01 13:46:46,537:INFO:Starting cross validation
+2023-03-01 13:46:46,542:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2023-03-01 13:46:48,225:WARNING:create_model() for lightgbm raised an exception or returned all 0.0, trying without fit_kwargs:
+2023-03-01 13:46:48,234:WARNING:Traceback (most recent call last):
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pycaret_experiment\supervised_experiment.py", line 794, in compare_models
+    model, model_fit_time = self._create_model(**create_model_args)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pycaret_experiment\supervised_experiment.py", line 1523, in _create_model
+    model, model_fit_time, model_results, _ = self._create_model_with_cv(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pycaret_experiment\supervised_experiment.py", line 1117, in _create_model_with_cv
+    scores = cross_validate(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\model_selection\_validation.py", line 285, in cross_validate
+    _warn_or_raise_about_fit_failures(results, error_score)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\model_selection\_validation.py", line 367, in _warn_or_raise_about_fit_failures
+    raise ValueError(all_fits_failed_message)
+ValueError: 
+All the 10 fits failed.
+It is very likely that your model is misconfigured.
+You can try to debug the error by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\model_selection\_validation.py", line 686, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py", line 252, in fit
+    fitted_estimator = self._memory_fit(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\joblib\memory.py", line 594, in __call__
+    return self._cached_call(args, kwargs)[0]
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\memory.py", line 369, in _cached_call
+    out, metadata = self.call(*args, **kwargs)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\memory.py", line 280, in call
+    output = self.func(*args, **kwargs)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py", line 66, in _fit_one
+    transformer.fit(*args, **fit_params)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\sklearn.py", line 967, in fit
+    super().fit(X, _y, sample_weight=sample_weight, init_score=init_score, eval_set=valid_sets,
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\sklearn.py", line 748, in fit
+    self._Booster = train(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\engine.py", line 271, in train
+    booster = Booster(params=params, train_set=train_set)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 2605, in __init__
+    train_set.construct()
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 1815, in construct
+    self._lazy_init(self.data, label=self.label,
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 1573, in _lazy_init
+    return self.set_feature_name(feature_name)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 2142, in set_feature_name
+    _safe_call(_LIB.LGBM_DatasetSetFeatureNames(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 125, in _safe_call
+    raise LightGBMError(_LIB.LGBM_GetLastError().decode('utf-8'))
+lightgbm.basic.LightGBMError: Feature (ENT_METHOD_DESC_Admission) appears more than one time.
+
+--------------------------------------------------------------------------------
+9 fits failed with the following error:
+Traceback (most recent call last):
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\model_selection\_validation.py", line 686, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py", line 252, in fit
+    fitted_estimator = self._memory_fit(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\joblib\memory.py", line 594, in __call__
+    return self._cached_call(args, kwargs)[0]
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\memory.py", line 369, in _cached_call
+    out, metadata = self.call(*args, **kwargs)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\memory.py", line 280, in call
+    output = self.func(*args, **kwargs)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py", line 66, in _fit_one
+    transformer.fit(*args, **fit_params)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\sklearn.py", line 967, in fit
+    super().fit(X, _y, sample_weight=sample_weight, init_score=init_score, eval_set=valid_sets,
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\sklearn.py", line 748, in fit
+    self._Booster = train(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\engine.py", line 271, in train
+    booster = Booster(params=params, train_set=train_set)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 2605, in __init__
+    train_set.construct()
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 1815, in construct
+    self._lazy_init(self.data, label=self.label,
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 1573, in _lazy_init
+    return self.set_feature_name(feature_name)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 2142, in set_feature_name
+    _safe_call(_LIB.LGBM_DatasetSetFeatureNames(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 125, in _safe_call
+    raise LightGBMError(_LIB.LGBM_GetLastError().decode('utf-8'))
+lightgbm.basic.LightGBMError: Do not support special JSON characters in feature name.
+
+
+2023-03-01 13:46:48,235:INFO:Initializing create_model()
+2023-03-01 13:46:48,235:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, estimator=lightgbm, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000026A24E2F430>, model_only=True, return_train_score=False, kwargs={})
+2023-03-01 13:46:48,235:INFO:Checking exceptions
+2023-03-01 13:46:48,235:INFO:Importing libraries
+2023-03-01 13:46:48,235:INFO:Copying training dataset
+2023-03-01 13:46:48,241:INFO:Defining folds
+2023-03-01 13:46:48,241:INFO:Declaring metric variables
+2023-03-01 13:46:48,247:INFO:Importing untrained model
+2023-03-01 13:46:48,251:INFO:Light Gradient Boosting Machine Imported successfully
+2023-03-01 13:46:48,262:INFO:Starting cross validation
+2023-03-01 13:46:48,265:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2023-03-01 13:46:49,901:ERROR:create_model() for lightgbm raised an exception or returned all 0.0:
+2023-03-01 13:46:49,901:ERROR:Traceback (most recent call last):
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pycaret_experiment\supervised_experiment.py", line 794, in compare_models
+    model, model_fit_time = self._create_model(**create_model_args)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pycaret_experiment\supervised_experiment.py", line 1523, in _create_model
+    model, model_fit_time, model_results, _ = self._create_model_with_cv(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pycaret_experiment\supervised_experiment.py", line 1117, in _create_model_with_cv
+    scores = cross_validate(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\model_selection\_validation.py", line 285, in cross_validate
+    _warn_or_raise_about_fit_failures(results, error_score)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\model_selection\_validation.py", line 367, in _warn_or_raise_about_fit_failures
+    raise ValueError(all_fits_failed_message)
+ValueError: 
+All the 10 fits failed.
+It is very likely that your model is misconfigured.
+You can try to debug the error by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\model_selection\_validation.py", line 686, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py", line 252, in fit
+    fitted_estimator = self._memory_fit(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\joblib\memory.py", line 594, in __call__
+    return self._cached_call(args, kwargs)[0]
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\memory.py", line 369, in _cached_call
+    out, metadata = self.call(*args, **kwargs)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\memory.py", line 280, in call
+    output = self.func(*args, **kwargs)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py", line 66, in _fit_one
+    transformer.fit(*args, **fit_params)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\sklearn.py", line 967, in fit
+    super().fit(X, _y, sample_weight=sample_weight, init_score=init_score, eval_set=valid_sets,
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\sklearn.py", line 748, in fit
+    self._Booster = train(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\engine.py", line 271, in train
+    booster = Booster(params=params, train_set=train_set)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 2605, in __init__
+    train_set.construct()
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 1815, in construct
+    self._lazy_init(self.data, label=self.label,
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 1573, in _lazy_init
+    return self.set_feature_name(feature_name)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 2142, in set_feature_name
+    _safe_call(_LIB.LGBM_DatasetSetFeatureNames(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 125, in _safe_call
+    raise LightGBMError(_LIB.LGBM_GetLastError().decode('utf-8'))
+lightgbm.basic.LightGBMError: Feature (ENT_METHOD_DESC_Admission) appears more than one time.
+
+--------------------------------------------------------------------------------
+9 fits failed with the following error:
+Traceback (most recent call last):
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\model_selection\_validation.py", line 686, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py", line 252, in fit
+    fitted_estimator = self._memory_fit(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\joblib\memory.py", line 594, in __call__
+    return self._cached_call(args, kwargs)[0]
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\memory.py", line 369, in _cached_call
+    out, metadata = self.call(*args, **kwargs)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\memory.py", line 280, in call
+    output = self.func(*args, **kwargs)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py", line 66, in _fit_one
+    transformer.fit(*args, **fit_params)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\sklearn.py", line 967, in fit
+    super().fit(X, _y, sample_weight=sample_weight, init_score=init_score, eval_set=valid_sets,
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\sklearn.py", line 748, in fit
+    self._Booster = train(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\engine.py", line 271, in train
+    booster = Booster(params=params, train_set=train_set)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 2605, in __init__
+    train_set.construct()
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 1815, in construct
+    self._lazy_init(self.data, label=self.label,
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 1573, in _lazy_init
+    return self.set_feature_name(feature_name)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 2142, in set_feature_name
+    _safe_call(_LIB.LGBM_DatasetSetFeatureNames(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 125, in _safe_call
+    raise LightGBMError(_LIB.LGBM_GetLastError().decode('utf-8'))
+lightgbm.basic.LightGBMError: Do not support special JSON characters in feature name.
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pycaret_experiment\supervised_experiment.py", line 810, in compare_models
+    model, model_fit_time = self._create_model(**create_model_args)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pycaret_experiment\supervised_experiment.py", line 1523, in _create_model
+    model, model_fit_time, model_results, _ = self._create_model_with_cv(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pycaret_experiment\supervised_experiment.py", line 1117, in _create_model_with_cv
+    scores = cross_validate(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\model_selection\_validation.py", line 285, in cross_validate
+    _warn_or_raise_about_fit_failures(results, error_score)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\model_selection\_validation.py", line 367, in _warn_or_raise_about_fit_failures
+    raise ValueError(all_fits_failed_message)
+ValueError: 
+All the 10 fits failed.
+It is very likely that your model is misconfigured.
+You can try to debug the error by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\model_selection\_validation.py", line 686, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py", line 252, in fit
+    fitted_estimator = self._memory_fit(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\joblib\memory.py", line 594, in __call__
+    return self._cached_call(args, kwargs)[0]
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\memory.py", line 369, in _cached_call
+    out, metadata = self.call(*args, **kwargs)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\memory.py", line 280, in call
+    output = self.func(*args, **kwargs)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py", line 66, in _fit_one
+    transformer.fit(*args, **fit_params)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\sklearn.py", line 967, in fit
+    super().fit(X, _y, sample_weight=sample_weight, init_score=init_score, eval_set=valid_sets,
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\sklearn.py", line 748, in fit
+    self._Booster = train(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\engine.py", line 271, in train
+    booster = Booster(params=params, train_set=train_set)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 2605, in __init__
+    train_set.construct()
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 1815, in construct
+    self._lazy_init(self.data, label=self.label,
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 1573, in _lazy_init
+    return self.set_feature_name(feature_name)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 2142, in set_feature_name
+    _safe_call(_LIB.LGBM_DatasetSetFeatureNames(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 125, in _safe_call
+    raise LightGBMError(_LIB.LGBM_GetLastError().decode('utf-8'))
+lightgbm.basic.LightGBMError: Feature (ENT_METHOD_DESC_Admission) appears more than one time.
+
+--------------------------------------------------------------------------------
+9 fits failed with the following error:
+Traceback (most recent call last):
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\model_selection\_validation.py", line 686, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py", line 252, in fit
+    fitted_estimator = self._memory_fit(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\joblib\memory.py", line 594, in __call__
+    return self._cached_call(args, kwargs)[0]
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\memory.py", line 369, in _cached_call
+    out, metadata = self.call(*args, **kwargs)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\memory.py", line 280, in call
+    output = self.func(*args, **kwargs)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py", line 66, in _fit_one
+    transformer.fit(*args, **fit_params)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\sklearn.py", line 967, in fit
+    super().fit(X, _y, sample_weight=sample_weight, init_score=init_score, eval_set=valid_sets,
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\sklearn.py", line 748, in fit
+    self._Booster = train(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\engine.py", line 271, in train
+    booster = Booster(params=params, train_set=train_set)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 2605, in __init__
+    train_set.construct()
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 1815, in construct
+    self._lazy_init(self.data, label=self.label,
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 1573, in _lazy_init
+    return self.set_feature_name(feature_name)
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 2142, in set_feature_name
+    _safe_call(_LIB.LGBM_DatasetSetFeatureNames(
+  File "c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\lightgbm\basic.py", line 125, in _safe_call
+    raise LightGBMError(_LIB.LGBM_GetLastError().decode('utf-8'))
+lightgbm.basic.LightGBMError: Do not support special JSON characters in feature name.
+
+
+2023-03-01 13:46:49,902:INFO:Initializing Dummy Classifier
+2023-03-01 13:46:49,902:INFO:Total runtime is 1.2423002759615578 minutes
+2023-03-01 13:46:49,905:INFO:SubProcess create_model() called ==================================
+2023-03-01 13:46:49,905:INFO:Initializing create_model()
+2023-03-01 13:46:49,905:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, estimator=dummy, fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000026A24E2F430>, model_only=True, return_train_score=False, kwargs={})
+2023-03-01 13:46:49,905:INFO:Checking exceptions
+2023-03-01 13:46:49,906:INFO:Importing libraries
+2023-03-01 13:46:49,906:INFO:Copying training dataset
+2023-03-01 13:46:49,914:INFO:Defining folds
+2023-03-01 13:46:49,915:INFO:Declaring metric variables
+2023-03-01 13:46:49,919:INFO:Importing untrained model
+2023-03-01 13:46:49,924:INFO:Dummy Classifier Imported successfully
+2023-03-01 13:46:49,935:INFO:Starting cross validation
+2023-03-01 13:46:49,940:INFO:Cross validating with StratifiedKFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2023-03-01 13:46:51,596:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:230: UserWarning: Persisting input arguments took 0.52s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, y = self._memory_transform(
+
+2023-03-01 13:46:53,275:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 1.22s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:53,414:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 1.34s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:53,440:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 1.19s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:53,551:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 1.34s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:53,589:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 1.22s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:53,621:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\metrics\_classification.py:1344: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+
+2023-03-01 13:46:53,915:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\metrics\_classification.py:1344: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+
+2023-03-01 13:46:54,033:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 1.24s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:54,058:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\metrics\_classification.py:1344: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+
+2023-03-01 13:46:54,188:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\metrics\_classification.py:1344: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+
+2023-03-01 13:46:54,313:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\metrics\_classification.py:1344: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+
+2023-03-01 13:46:54,332:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 1.51s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:54,361:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\metrics\_classification.py:1344: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+
+2023-03-01 13:46:54,592:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\pycaret\internal\pipeline.py:295: UserWarning: Persisting input arguments took 1.81s to run.
+If this happens often in your code, it can cause performance problems 
+(results will be correct in all cases). 
+The reason for this is probably some large input arguments for a wrapped
+ function (e.g. large strings).
+THIS IS A JOBLIB ISSUE. If you can, kindly provide the joblib's team with an
+ example so that they can fix the problem.
+  X, _ = self._memory_full_transform(self, X, None, with_final=False)
+
+2023-03-01 13:46:54,711:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\metrics\_classification.py:1344: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+
+2023-03-01 13:46:54,939:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\metrics\_classification.py:1344: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+
+2023-03-01 13:46:57,661:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\metrics\_classification.py:1344: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+
+2023-03-01 13:46:57,772:WARNING:c:\Users\acer\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\metrics\_classification.py:1344: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+
+2023-03-01 13:46:57,776:INFO:Calculating mean and std
+2023-03-01 13:46:57,778:INFO:Creating metrics dataframe
+2023-03-01 13:46:57,783:INFO:Uploading results into container
+2023-03-01 13:46:57,785:INFO:Uploading model into container now
+2023-03-01 13:46:57,787:INFO:_master_model_container: 13
+2023-03-01 13:46:57,787:INFO:_display_container: 2
+2023-03-01 13:46:57,788:INFO:DummyClassifier(constant=None, random_state=1343, strategy='prior')
+2023-03-01 13:46:57,788:INFO:create_model() successfully completed......................................
+2023-03-01 13:46:57,946:INFO:SubProcess create_model() end ==================================
+2023-03-01 13:46:57,946:INFO:Creating metrics dataframe
+2023-03-01 13:46:57,992:INFO:Initializing create_model()
+2023-03-01 13:46:57,992:INFO:create_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, estimator=DecisionTreeClassifier(ccp_alpha=0.0, class_weight=None, criterion='gini',
+                       max_depth=None, max_features=None, max_leaf_nodes=None,
+                       min_impurity_decrease=0.0, min_samples_leaf=1,
+                       min_samples_split=2, min_weight_fraction_leaf=0.0,
+                       random_state=1343, splitter='best'), fold=StratifiedKFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, kwargs={})
+2023-03-01 13:46:57,992:INFO:Checking exceptions
+2023-03-01 13:46:57,996:INFO:Importing libraries
+2023-03-01 13:46:57,996:INFO:Copying training dataset
+2023-03-01 13:46:58,012:INFO:Defining folds
+2023-03-01 13:46:58,012:INFO:Declaring metric variables
+2023-03-01 13:46:58,013:INFO:Importing untrained model
+2023-03-01 13:46:58,013:INFO:Declaring custom model
+2023-03-01 13:46:58,014:INFO:Decision Tree Classifier Imported successfully
+2023-03-01 13:46:58,023:INFO:Cross validation set to False
+2023-03-01 13:46:58,023:INFO:Fitting Model
+2023-03-01 13:46:59,016:INFO:DecisionTreeClassifier(ccp_alpha=0.0, class_weight=None, criterion='gini',
+                       max_depth=None, max_features=None, max_leaf_nodes=None,
+                       min_impurity_decrease=0.0, min_samples_leaf=1,
+                       min_samples_split=2, min_weight_fraction_leaf=0.0,
+                       random_state=1343, splitter='best')
+2023-03-01 13:46:59,016:INFO:create_model() successfully completed......................................
+2023-03-01 13:46:59,159:INFO:_master_model_container: 13
+2023-03-01 13:46:59,160:INFO:_display_container: 2
+2023-03-01 13:46:59,161:INFO:DecisionTreeClassifier(ccp_alpha=0.0, class_weight=None, criterion='gini',
+                       max_depth=None, max_features=None, max_leaf_nodes=None,
+                       min_impurity_decrease=0.0, min_samples_leaf=1,
+                       min_samples_split=2, min_weight_fraction_leaf=0.0,
+                       random_state=1343, splitter='best')
+2023-03-01 13:46:59,161:INFO:compare_models() successfully completed......................................
+2023-03-01 13:46:59,355:INFO:Initializing predict_model()
+2023-03-01 13:46:59,355:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x0000026A3A689720>, estimator=DecisionTreeClassifier(ccp_alpha=0.0, class_weight=None, criterion='gini',
+                       max_depth=None, max_features=None, max_leaf_nodes=None,
+                       min_impurity_decrease=0.0, min_samples_leaf=1,
+                       min_samples_split=2, min_weight_fraction_leaf=0.0,
+                       random_state=1343, splitter='best'), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, replace_labels_in_column=<function _SupervisedExperiment.predict_model.<locals>.replace_labels_in_column at 0x0000026A3A1BA440>)
+2023-03-01 13:46:59,356:INFO:Checking exceptions
+2023-03-01 13:46:59,356:INFO:Preloading libraries
+2023-03-01 13:46:59,361:INFO:Set up data.
+2023-03-01 13:46:59,397:INFO:Set up index.
+2023-03-01 13:47:00,671:INFO:Initializing save_model()
+2023-03-01 13:47:00,671:INFO:save_model(model=DecisionTreeClassifier(ccp_alpha=0.0, class_weight=None, criterion='gini',
+                       max_depth=None, max_features=None, max_leaf_nodes=None,
+                       min_impurity_decrease=0.0, min_samples_leaf=1,
+                       min_samples_split=2, min_weight_fraction_leaf=0.0,
+                       random_state=1343, splitter='best'), model_name=test1, prep_pipe_=Pipeline(memory=FastMemory(location=C:\Users\acer\AppData\Local\Temp\joblib),
+         steps=[('clean_column_names',
+                 TransformerWrapper(exclude=None, include=None,
+                                    transformer=CleanColumnNames(match='[\\]\\[\\,\\{\\}\\"\\:]+'))),
+                ('label_encoding',
+                 TransformerWrapperWithInverse(exclude=None, include=None,
+                                               transformer=LabelEncoder())),
+                ('date_feature_extractor',
+                 Trans...
+                                             'PREV_INSTITUTION_NAME',
+                                             'INSTITUTION_PROVINCE_ID',
+                                             'INSTITUTION_PROVINCE_NAME'],
+                                    transformer=LeaveOneOutEncoder(cols=['STUDENT_ID',
+                                                                         'PROVINCE_NAME_THAI',
+                                                                         'PREV_INSTITUTION_NAME',
+                                                                         'INSTITUTION_PROVINCE_ID',
+                                                                         'INSTITUTION_PROVINCE_NAME'],
+                                                                   drop_invariant=False,
+                                                                   handle_missing='return_nan',
+                                                                   handle_unknown='value',
+                                                                   random_state=1343,
+                                                                   return_df=True,
+                                                                   sigma=None,
+                                                                   verbose=0)))],
+         verbose=False), verbose=True, use_case=MLUsecase.CLASSIFICATION, kwargs={})
+2023-03-01 13:47:00,671:INFO:Adding model into prep_pipe
+2023-03-01 13:47:00,704:INFO:test1.pkl saved in current working directory
+2023-03-01 13:47:00,810:INFO:Pipeline(memory=FastMemory(location=C:\Users\acer\AppData\Local\Temp\joblib),
+         steps=[('clean_column_names',
+                 TransformerWrapper(exclude=None, include=None,
+                                    transformer=CleanColumnNames(match='[\\]\\[\\,\\{\\}\\"\\:]+'))),
+                ('label_encoding',
+                 TransformerWrapperWithInverse(exclude=None, include=None,
+                                               transformer=LabelEncoder())),
+                ('date_feature_extractor',
+                 Trans...
+                                                                   handle_unknown='value',
+                                                                   random_state=1343,
+                                                                   return_df=True,
+                                                                   sigma=None,
+                                                                   verbose=0))),
+                ('trained_model',
+                 DecisionTreeClassifier(ccp_alpha=0.0, class_weight=None,
+                                        criterion='gini', max_depth=None,
+                                        max_features=None, max_leaf_nodes=None,
+                                        min_impurity_decrease=0.0,
+                                        min_samples_leaf=1, min_samples_split=2,
+                                        min_weight_fraction_leaf=0.0,
+                                        random_state=1343, splitter='best'))],
+         verbose=False)
+2023-03-01 13:47:00,811:INFO:save_model() successfully completed......................................
+2023-03-01 13:47:01,136:INFO:Initializing load_model()
+2023-03-01 13:47:01,136:INFO:load_model(model_name=test1, platform=None, authentication=None, verbose=True)
